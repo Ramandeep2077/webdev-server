@@ -1,0 +1,6 @@
+[
+  { "_id": "A101", "title": "A1 - ENV + HTML", "course": "1234", "description": "Set up the development environment and build HTML pages.", "points": 100, "availableFrom": "2026-09-09T00:00", "dueDate": "2026-09-16T23:59", "availableUntil": "2026-09-23T23:59" },
+  { "_id": "A102", "title": "A2 - CSS + BOOTSTRAP", "course": "1234", "description": "Style the Kambaz screens with CSS and Bootstrap.", "points": 100, "availableFrom": "2026-09-16T00:00", "dueDate": "2026-09-23T23:59", "availableUntil": "2026-09-30T23:59" },
+  { "_id": "A201", "title": "A1 - Node Basics", "course": "2345", "description": "Write your first Node.js programs.", "points": 100, "availableFrom": "2026-09-09T00:00", "dueDate": "2026-09-16T23:59", "availableUntil": "2026-09-23T23:59" },
+  { "_id": "A301", "title": "A1 - Mongo Shell", "course": "3456", "description": "Query documents with the Mongo shell.", "points": 100, "availableFrom": "2026-09-09T00:00", "dueDate": "2026-09-16T23:59", "availableUntil": "2026-09-23T23:59" }
+]

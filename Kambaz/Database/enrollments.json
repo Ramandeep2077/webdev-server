@@ -1,0 +1,8 @@
+[
+  { "_id": "121-1234", "user": "121", "course": "1234", "status": "ENROLLED" },
+  { "_id": "121-2345", "user": "121", "course": "2345", "status": "ENROLLED" },
+  { "_id": "122-1234", "user": "122", "course": "1234", "status": "ENROLLED" },
+  { "_id": "123-1234", "user": "123", "course": "1234", "status": "ENROLLED" },
+  { "_id": "124-3456", "user": "124", "course": "3456", "status": "ENROLLED" },
+  { "_id": "125-1234", "user": "125", "course": "1234", "status": "ENROLLED" }
+]

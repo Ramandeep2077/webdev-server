@@ -1,0 +1,5 @@
+[
+  { "_id": "todo-1", "title": "Install Mongoose", "description": "npm install mongoose", "completed": true },
+  { "_id": "todo-2", "title": "Connect to Atlas", "description": "Set DATABASE_CONNECTION_STRING", "completed": false },
+  { "_id": "todo-3", "title": "Deploy to Render", "description": "Create a new web service", "completed": false }
+]

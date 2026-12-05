@@ -1,0 +1,7 @@
+[
+  { "_id": "mod-1234-1", "course": "1234", "name": "Week 1: React Foundations", "description": "Components and JSX", "lessons": [{ "title": "LEARNING OBJECTIVES", "items": ["Understand component-based interfaces"] }] },
+  { "_id": "mod-1234-2", "course": "1234", "name": "Week 2: State and Events", "description": "Hooks and events", "lessons": [{ "title": "READING", "items": ["Manage component state"] }] },
+  { "_id": "mod-2345-1", "course": "2345", "name": "Week 1: Node.js Runtime", "description": "Node modules", "lessons": [{ "title": "READING", "items": ["Use Node.js modules"] }] },
+  { "_id": "mod-2345-2", "course": "2345", "name": "Week 2: Express APIs", "description": "RESTful routes", "lessons": [{ "title": "LAB", "items": ["Build REST endpoints"] }] },
+  { "_id": "mod-3456-1", "course": "3456", "name": "Week 1: Document Databases", "description": "MongoDB basics", "lessons": [{ "title": "LEARNING OBJECTIVES", "items": ["Model document data"] }] }
+]

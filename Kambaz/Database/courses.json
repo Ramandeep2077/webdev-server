@@ -1,0 +1,5 @@
+[
+  { "_id": "1234", "name": "CS1234 React JS", "number": "CS1234", "courseNumber": "CS1234", "subtitle": "Full Stack software developer", "description": "Full Stack software developer", "department": "D123", "credits": 4, "term": "Fall 2026", "startDate": "2026-09-09", "endDate": "2026-12-15", "image": "/images/reactjs.jpg" },
+  { "_id": "2345", "name": "CS2345 Node JS", "number": "CS2345", "courseNumber": "CS2345", "subtitle": "Server side JavaScript", "description": "Server side JavaScript", "department": "D134", "credits": 3, "term": "Fall 2026", "startDate": "2026-09-09", "endDate": "2026-12-15", "image": "/images/nodejs.jpg" },
+  { "_id": "3456", "name": "CS3456 MongoDB", "number": "CS3456", "courseNumber": "CS3456", "subtitle": "NoSQL Databases", "description": "NoSQL Databases", "department": "D145", "credits": 3, "term": "Fall 2026", "startDate": "2026-09-09", "endDate": "2026-12-15", "image": "/images/mongodb.jpg" }
+]
