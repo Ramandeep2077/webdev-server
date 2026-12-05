@@ -1,0 +1,98 @@
+[
+  {
+    "_id": "quiz-1234-1",
+    "title": "React Fundamentals Quiz",
+    "description": "Test your knowledge of React basics.",
+    "course": "1234",
+    "quizType": "Graded Quiz",
+    "assignmentGroup": "Quizzes",
+    "shuffleAnswers": true,
+    "timeLimit": 20,
+    "multipleAttempts": false,
+    "howManyAttempts": 1,
+    "showCorrectAnswers": "",
+    "accessCode": "",
+    "oneQuestionAtATime": true,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "dueDate": "2026-12-15",
+    "availableDate": "2026-11-01",
+    "untilDate": "2026-12-15",
+    "published": true,
+    "questions": [
+      {
+        "_id": "q1-mc",
+        "type": "Multiple Choice",
+        "title": "React Library",
+        "points": 5,
+        "question": "What is React primarily used for?",
+        "choices": [
+          { "_id": "c1", "text": "Building user interfaces", "isCorrect": true },
+          { "_id": "c2", "text": "Database management", "isCorrect": false },
+          { "_id": "c3", "text": "Server-side rendering only", "isCorrect": false },
+          { "_id": "c4", "text": "Network requests", "isCorrect": false }
+        ],
+        "correctAnswer": true,
+        "possibleAnswers": []
+      },
+      {
+        "_id": "q1-tf",
+        "type": "True/False",
+        "title": "JSX Syntax",
+        "points": 5,
+        "question": "JSX is a syntax extension for JavaScript.",
+        "choices": [],
+        "correctAnswer": true,
+        "possibleAnswers": []
+      },
+      {
+        "_id": "q1-fb",
+        "type": "Fill in the Blank",
+        "title": "React Hook",
+        "points": 5,
+        "question": "The React hook used to manage state in a functional component is called ______.",
+        "choices": [],
+        "correctAnswer": true,
+        "possibleAnswers": ["useState", "usestate", "UseState"]
+      }
+    ]
+  },
+  {
+    "_id": "quiz-1234-2",
+    "title": "Component Lifecycle Quiz",
+    "description": "Understanding React component lifecycle and hooks.",
+    "course": "1234",
+    "quizType": "Practice Quiz",
+    "assignmentGroup": "Quizzes",
+    "shuffleAnswers": false,
+    "timeLimit": 10,
+    "multipleAttempts": true,
+    "howManyAttempts": 3,
+    "showCorrectAnswers": "After submission",
+    "accessCode": "",
+    "oneQuestionAtATime": false,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "dueDate": "2026-12-15",
+    "availableDate": "2026-11-01",
+    "untilDate": "2026-12-15",
+    "published": false,
+    "questions": [
+      {
+        "_id": "q2-mc",
+        "type": "Multiple Choice",
+        "title": "useEffect",
+        "points": 10,
+        "question": "Which hook runs after every render by default?",
+        "choices": [
+          { "_id": "c5", "text": "useEffect", "isCorrect": true },
+          { "_id": "c6", "text": "useState", "isCorrect": false },
+          { "_id": "c7", "text": "useCallback", "isCorrect": false },
+          { "_id": "c8", "text": "useRef", "isCorrect": false }
+        ],
+        "correctAnswer": true,
+        "possibleAnswers": []
+      }
+    ]
+  }
+]

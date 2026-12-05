@@ -6,6 +6,7 @@ const ModuleModel = require("../Modules/model");
 const AssignmentModel = require("../Assignments/model");
 const EnrollmentModel = require("../Enrollments/model");
 const TodoModel = require("../../Lab6/model");
+const QuizModel = require("../Quizzes/model");
 
 const seeds = [
   [UserModel, require("./users.json")],
@@ -14,6 +15,7 @@ const seeds = [
   [AssignmentModel, require("./assignments.json")],
   [EnrollmentModel, require("./enrollments.json")],
   [TodoModel, require("./todos.json")],
+  [QuizModel, require("./quizzes.json")],
 ];
 
 module.exports = async function seedDatabase() {

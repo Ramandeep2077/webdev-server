@@ -10,6 +10,8 @@ const UserRoutes = require("./Kambaz/Users/routes");
 const CourseRoutes = require("./Kambaz/Courses/routes");
 const ModuleRoutes = require("./Kambaz/Modules/routes");
 const AssignmentRoutes = require("./Kambaz/Assignments/routes");
+const QuizRoutes = require("./Kambaz/Quizzes/routes");
+const QuizAttemptRoutes = require("./Kambaz/QuizAttempts/routes");
 const seedDatabase = require("./Kambaz/Database/seed");
 
 const PORT = process.env.PORT || 4000;
@@ -72,6 +74,8 @@ UserRoutes(app);
 CourseRoutes(app);
 ModuleRoutes(app);
 AssignmentRoutes(app);
+QuizRoutes(app);
+QuizAttemptRoutes(app);
 
 app.use((err, req, res, next) => {
   console.error(err);
